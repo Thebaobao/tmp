@@ -1,0 +1,75 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}首页 - EZ Race 商城{% endblock %}
+{% block content %}
+<div class="hero-section">
+  <div class="hero-title">安全商城 · 极速体验</div>
+  <div class="hero-subtitle">提现、充值、购买 FLAG，一站式安全服务体验。我们承诺保障您的每一分资产安全（大概）。</div>
+  <div style="display:flex;gap:1rem;justify-content:center;">
+    <a href="/recharge" class="btn btn-primary" style="background:white;color:var(--primary);">领取红包</a>
+    <a href="/purchase_flag" class="btn btn-outline" style="color:white;border-color:white;">购买 FLAG</a>
+  </div>
+</div>
+
+<div class="card-grid">
+  <!-- 提现卡片 -->
+  <div class="card">
+    <div class="card-header">
+      <h3 class="card-title">极速提现</h3>
+    </div>
+    <div class="card-body">
+      <div style="display:flex;justify-content:center;margin-bottom:1.5rem;">
+        <img src="{% static 'withdraw.svg' %}" alt="提现" height="120" style="opacity:0.8">
+      </div>
+      <p class="text-muted" style="margin-bottom:1rem;">支持任意整数金额提现，实时更新余额。秒级到账，0 手续费。</p>
+      <div style="display:flex;gap:0.5rem;">
+        <span class="badge">秒到账</span>
+        <span class="badge">0 手续费</span>
+      </div>
+    </div>
+    <div class="card-footer">
+      <a href="/withdraw" class="btn btn-primary" style="width:100%">立即提现</a>
+    </div>
+  </div>
+
+  <!-- 充值卡片 -->
+  <div class="card">
+    <div class="card-header">
+      <h3 class="card-title">新人红包</h3>
+    </div>
+    <div class="card-body">
+      <div style="display:flex;justify-content:center;margin-bottom:1.5rem;">
+        <img src="{% static 'recharge.svg' %}" alt="充值" height="120" style="opacity:0.8">
+      </div>
+      <p class="text-muted" style="margin-bottom:1rem;">新用户注册即送 10 元体验金。每人限领一次，立即到账。</p>
+      <div style="display:flex;gap:0.5rem;">
+        <span class="badge">限时活动</span>
+        <span class="badge">新人专享</span>
+      </div>
+    </div>
+    <div class="card-footer">
+      <a href="/recharge" class="btn btn-primary" style="width:100%">领取红包</a>
+    </div>
+  </div>
+
+  <!-- FLAG 卡片 -->
+  <div class="card">
+    <div class="card-header">
+      <h3 class="card-title">限量 FLAG</h3>
+    </div>
+    <div class="card-body">
+      <div style="display:flex;justify-content:center;margin-bottom:1.5rem;">
+        <img src="{% static 'flag.svg' %}" alt="FLAG" height="120" style="opacity:0.8">
+      </div>
+      <p class="text-muted" style="margin-bottom:1rem;">EZ Race 独家纪念 FLAG。数量有限，先到先得。售价：<span class="text-primary" style="font-weight:700">¥50</span></p>
+      <div style="display:flex;gap:0.5rem;">
+        <span class="badge">限量发售</span>
+        <span class="badge">珍藏版</span>
+      </div>
+    </div>
+    <div class="card-footer">
+      <a href="/purchase_flag" class="btn btn-primary" style="width:100%">立即购买</a>
+    </div>
+  </div>
+</div>
+{% endblock %}

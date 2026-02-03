@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffaad4"/>
+      <stop offset="1" stop-color="#ff6b9a"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="16" fill="url(#g)"/>
+  <path d="M100 150c-30-22-50-40-50-63 0-15 11-27 26-27 12 0 19 6 24 14 5-8 12-14 24-14 15 0 26 12 26 27 0 23-20 41-50 63z" fill="#fff"/>
+  <text x="60" y="35" font-size="20" fill="#fff" font-weight="700">LOVE</text>
+</svg>

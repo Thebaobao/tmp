@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}提现 - EZ Race 商城{% endblock %}
+{% block content %}
+<div class="container" style="max-width:600px;">
+  <div class="card">
+    <div class="card-header">
+      <h3 class="card-title">极速提现</h3>
+    </div>
+    <div class="card-body">
+      <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1.5rem;">
+        <div style="background:#e0e7ff;padding:1rem;border-radius:50%;">
+          <img src="{% static 'withdraw.svg' %}" alt="提现" width="40" height="40">
+        </div>
+        <div>
+          <div style="font-weight:600;font-size:1.1rem;">秒到账 · 0 手续费</div>
+          <div class="text-muted">当前余额：<span class="text-primary" style="font-weight:700">¥{{ user.money }}</span></div>
+        </div>
+      </div>
+      
+      <form method="post">
+        {% csrf_token %}
+        <div class="form-group">
+          <label class="form-label">提现金额</label>
+          {{ form.amount }}
+          {% if form.amount.errors %}
+            <div class="text-danger" style="font-size:0.875rem;margin-top:0.5rem;">{{ form.amount.errors.0 }}</div>
+          {% endif %}
+        </div>
+        <button class="btn btn-primary" style="width:100%;justify-content:center;" type="submit">确认提现</button>
+      </form>
+    </div>
+    <div class="card-footer" style="justify-content:center;">
+      <a href="/" class="btn btn-ghost">返回首页</a>
+    </div>
+  </div>
+</div>
+{% endblock %}
